@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gutosegurolegal.github.io/korai-seguros/sitemap.xml

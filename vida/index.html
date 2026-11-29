@@ -1,0 +1,1141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <script>document.documentElement.classList.add("js");</script>
+  <meta charset="utf-8">
+  <link rel="canonical" href="https://gutosegurolegal.github.io/korai-seguros/vida/">
+  <meta property="og:url" content="https://gutosegurolegal.github.io/korai-seguros/vida/">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <noscript><style>
+    .reveal { opacity: 1 !important; transform: none !important; }
+    .hero-logo, .hero-copy .rule, .hero-copy .kicker, .hero h1, .hero .lead,
+    .hero .btn-hero, .hero .btn-agenda, .hero-ctas, .agenda-block, .agenda-hours,
+    .btn-familia, .hero-media {
+      animation: none !important; opacity: 1 !important; transform: none !important;
+    }
+  </style></noscript>
+  <title>Seguro de vida | Korai Seguros</title>
+  <meta name="description" content="Se você parar de trabalhar amanhã, quem paga as contas? Consultoria gratuita de seguro de vida com a Korai Seguros. WhatsApp (12) 99209-7388.">
+  <meta name="theme-color" content="#0A2A5C">
+  <meta name="robots" content="index,follow">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Seguro de vida | Korai Seguros">
+  <meta property="og:description" content="Se você parar de trabalhar amanhã, quem paga as contas? Consultoria gratuita com a Korai Seguros.">
+  <meta property="og:image" content="https://gutosegurolegal.github.io/korai-seguros/vida/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,580;0,9..144,600;1,9..144,500&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="img/logo-korai-lockup.webp" type="image/webp">
+  <link rel="preload" as="image" href="img/abertura-poster.jpg">
+  <style>
+    :root {
+      --navy: #0A2A5C;
+      --navy-deep: #071A3A;
+      --blue: #0040A0;
+      --gold: #B8954F;
+      --ink: #1A2332;
+      --muted: #5C6573;
+      --line: rgba(10, 42, 92, .12);
+      --bg: #F7F5F1;
+      --bg-alt: #EFECE6;
+      --white: #FFFcf8;
+      --wa: #0E7A57;
+      --wa-hover: #0B6246;
+      --max: 1120px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      .reveal { opacity: 1 !important; transform: none !important; }
+    }
+    body {
+      margin: 0;
+      font-family: "Outfit", "Segoe UI", system-ui, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: var(--blue); }
+    .skip {
+      position: absolute; left: -999px; top: 0;
+      background: var(--navy); color: #fff; padding: 8px 16px; z-index: 100;
+    }
+    .skip:focus { left: 8px; top: 8px; }
+    .wrap { width: min(var(--max), calc(100% - 48px)); margin-inline: auto; }
+
+    /* Header */
+    header.site {
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      z-index: 20;
+      background: transparent;
+      display: none; /* no stray header label on mobile; nav appears at 720px */
+    }
+    .head {
+      display: flex; align-items: center; justify-content: flex-end;
+      gap: 16px; padding: 18px 0;
+    }
+    nav.desk { display: none; gap: 32px; }
+    nav.desk a {
+      text-decoration: none; color: var(--muted);
+      font-size: .82rem; font-weight: 500; letter-spacing: .04em;
+    }
+    nav.desk a:hover { color: var(--navy); }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      text-decoration: none; font-weight: 600;
+      border-radius: 4px; min-height: 52px; padding: 12px 26px;
+      border: 0; text-align: center; cursor: pointer;
+      letter-spacing: .01em;
+    }
+    .btn-wa { background: var(--wa); color: #fff !important; }
+    .btn-wa:hover { background: var(--wa-hover); }
+    .btn-line {
+      background: transparent; color: var(--navy) !important;
+      border: 1px solid var(--navy);
+    }
+    .btn-line:hover { background: var(--navy); color: #fff !important; }
+    .btn-hero {
+      min-height: 58px; flex-direction: column; gap: 1px;
+      padding: 12px 28px 11px; font-size: 1rem;
+    }
+    .btn-hero .num { font-size: .88rem; font-weight: 500; opacity: .95; }
+
+    /* Hero — Guta, foto inteira em cartão na resolução nativa (sem recorte, sem upscale) */
+    .hero {
+      position: relative;
+      isolation: isolate;
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 36px 0 32px;
+      background: #F7F5F1;
+    }
+    .hero-stage {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
+    .hero-top {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+      gap: 16px;
+    }
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      display: flex; flex-direction: column;
+      align-items: center; text-align: center;
+      justify-content: flex-start;
+      gap: 22px;
+      flex: 0 0 auto;
+      width: 100%;
+      min-height: 0;
+      padding-bottom: 0;
+    }
+    .hero-photo {
+      margin: 0;
+      flex: 0 0 auto;
+      width: 100%;
+      max-width: 504px; /* 1008px nativos / 2, sem upscale em tela 2x */
+      border-radius: 16px;
+      overflow: hidden;
+      background: #EFECE6;
+      box-shadow: 0 16px 40px rgba(10,42,92,.10);
+    }
+    .hero-photo picture,
+    .hero-photo img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .hero-media {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+    .hero-video {
+      width: 100%;
+      aspect-ratio: 1080 / 608;
+      border-radius: 16px;
+      overflow: hidden;
+      background: #0A2A5C;
+      box-shadow: 0 16px 40px rgba(10,42,92,.10);
+    }
+    .hero-video video {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: contain;
+      vertical-align: middle;
+    }
+    .btn-familia {
+      white-space: normal;
+      text-wrap: balance;
+      line-height: 1.35;
+      font-size: .95rem;
+      font-weight: 600;
+      padding: 14px 22px;
+      min-height: 0;
+      width: 100%;
+      max-width: 100%;
+      text-align: center;
+    }
+    .guta-band {
+      padding: 8px 0 56px;
+      background: #F7F5F1;
+    }
+    .guta-band .hero-photo { margin: 0 auto; }
+    .hero-logo {
+      display: block;
+      width: 252px;
+      margin: 0 auto;
+    }
+    .hero-logo img {
+      width: 252px; height: auto;
+      margin: 0 auto;
+      filter: drop-shadow(0 8px 20px rgba(10,42,92,.12));
+    }
+    .rule {
+      display: block; width: 32px; height: 1.5px;
+      background: var(--gold); margin: 0 auto 16px;
+    }
+    .kicker {
+      margin: 0 0 12px;
+      font-size: .68rem; font-weight: 600;
+      letter-spacing: .2em; text-transform: uppercase;
+      color: var(--blue);
+    }
+    h1, h2 {
+      font-family: "Fraunces", Georgia, serif;
+      font-weight: 580; letter-spacing: -.03em;
+      color: var(--navy);
+    }
+    .hero h1 {
+      font-size: clamp(1.7rem, 6.4vw, 2.35rem);
+      line-height: 1.16;
+      margin: 0 auto 12px;
+      max-width: 16ch;
+      text-wrap: balance;
+    }
+    .hero .lead {
+      margin: 0 auto;
+      color: var(--muted);
+      font-size: 1rem;
+      max-width: 32ch;
+    }
+
+
+    /* Motion */
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: none; }
+    }
+    .hero-logo { animation: rise .9s cubic-bezier(.22,1,.36,1) both; }
+    .hero-copy .rule { animation: rise .9s cubic-bezier(.22,1,.36,1) .08s both; }
+    .hero-copy .kicker { animation: rise .9s cubic-bezier(.22,1,.36,1) .14s both; }
+    .hero h1 { animation: rise .95s cubic-bezier(.22,1,.36,1) .24s both; }
+    .hero .lead { animation: rise .95s cubic-bezier(.22,1,.36,1) .36s both; }
+    .hero .btn-hero { animation: rise .95s cubic-bezier(.22,1,.36,1) .52s both; }
+    .js .reveal {
+      opacity: 0; transform: translateY(18px);
+      transition: opacity .85s cubic-bezier(.22,1,.36,1), transform .85s cubic-bezier(.22,1,.36,1);
+    }
+    .js .reveal.in, .reveal { opacity: 1; transform: none; }
+    .reveal.d1 { transition-delay: .1s; }
+    .reveal.d2 { transition-delay: .2s; }
+
+    /* Offers */
+    .offers { padding: 72px 0 24px; }
+    .offer-grid { display: grid; gap: 20px; }
+    .offer {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      padding: 0 0 28px;
+      overflow: hidden;
+      display: flex; flex-direction: column; gap: 0;
+      box-shadow: inset 0 1.5px 0 var(--gold);
+      transition: transform .4s cubic-bezier(.22,1,.36,1), box-shadow .4s ease;
+    }
+    @media (hover: hover) {
+      .offer:hover {
+        transform: translateY(-4px);
+        box-shadow: inset 0 1.5px 0 var(--gold), 0 16px 40px rgba(10,42,92,.07);
+      }
+    }
+    .offer-photo { margin: 0; }
+    .offer-photo img {
+      width: 100%; height: 200px;
+      object-fit: cover; object-position: center 28%;
+      display: block;
+    }
+    .offer-body {
+      padding: 28px 28px 0;
+      display: flex; flex-direction: column; flex: 1;
+    }
+    .offer .icon { color: var(--navy); margin-bottom: 18px; }
+    .offer h2 { font-size: 1.55rem; margin: 0 0 12px; line-height: 1.25; }
+    .offer p { margin: 0 0 16px; color: var(--muted); font-size: .98rem; }
+    .offer .price-anchor {
+      margin: 0 0 8px;
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 1.08rem; font-weight: 580;
+      color: var(--navy); letter-spacing: -.02em;
+      line-height: 1.35;
+    }
+    .offer .price-anchor [data-preco] {
+      white-space: nowrap;
+      border-bottom: 1px dashed var(--gold);
+    }
+    .offer .price-note {
+      margin: 6px 0 14px;
+      color: var(--muted);
+      font-size: .82rem;
+      line-height: 1.45;
+      max-width: 42ch;
+    }
+    .offer .consult {
+      margin: 0 0 22px;
+      color: var(--muted);
+      font-size: .92rem;
+      line-height: 1.5;
+    }
+    .offer .btn { margin-top: auto; align-self: start; min-height: 46px; padding: 10px 20px; font-size: .9rem; }
+
+    /* Atmosphere band */
+    .atmosphere { margin: 8px 0 0; }
+    .atmosphere img {
+      width: 100%; height: 220px;
+      object-fit: cover; object-position: center 55%;
+      display: block;
+    }
+
+    /* Partners */
+    .partners {
+      padding: 56px 0;
+      text-align: center;
+      background: var(--bg-alt);
+    }
+    .partners .kicker { color: var(--gold); }
+    .logo-row {
+      display: flex; flex-wrap: wrap; justify-content: center; align-items: center;
+      gap: 36px 56px;
+      margin-top: 8px;
+    }
+    .logo-row img { height: 40px; width: auto; }
+    .logo-row img.azos { height: 34px; }
+    .partners .note {
+      margin: 28px auto 0; max-width: 46ch;
+      font-size: .76rem; color: var(--muted); line-height: 1.6;
+    }
+
+    /* Editorial images */
+    .editorial { padding: 8px 0 24px; }
+    .edit-grid { display: grid; gap: 16px; }
+    .edit-card { margin: 0; overflow: hidden; }
+    .edit-card img {
+      width: 100%; height: 240px;
+      object-fit: cover; object-position: center 30%;
+    }
+    .edit-card figcaption { padding: 18px 4px 8px; }
+    .edit-card .kicker { color: var(--gold); margin-bottom: 6px; }
+    .edit-card p {
+      margin: 0;
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 1.2rem; font-weight: 500;
+      color: var(--navy); letter-spacing: -.02em;
+      line-height: 1.3;
+    }
+
+    /* Sections */
+    .block { padding: 56px 0; }
+    .sec-head { margin-bottom: 28px; }
+    .sec-head .kicker { color: var(--gold); }
+    .sec-title {
+      font-size: clamp(1.55rem, 3.4vw, 2.05rem);
+      margin: 0 0 8px;
+    }
+    .sec-sub { margin: 0; color: var(--muted); max-width: 38ch; }
+
+    .who-list {
+      list-style: none; padding: 0; margin: 0;
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 0;
+    }
+    .who-list li {
+      padding: 14px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: .95rem; font-weight: 500;
+      color: var(--navy);
+    }
+
+    .cov-grid {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 22px 16px;
+      list-style: none; padding: 0; margin: 0;
+    }
+    .cov-grid li {
+      display: flex; align-items: center; gap: 12px;
+      font-size: .95rem; font-weight: 500; color: var(--navy);
+    }
+    .cov-grid svg { flex: 0 0 auto; color: var(--navy); }
+
+    /* Steps */
+    .steps {
+      display: grid; gap: 0;
+      list-style: none; padding: 0; margin: 0;
+      counter-reset: passo;
+    }
+    .steps li {
+      display: grid; grid-template-columns: 48px 1fr;
+      gap: 16px; align-items: baseline;
+      padding: 22px 0;
+      border-top: 1px solid var(--line);
+    }
+    .steps li:last-child { border-bottom: 1px solid var(--line); }
+    .steps li::before {
+      counter-increment: passo;
+      content: counter(passo, decimal-leading-zero);
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 1.25rem; font-weight: 500;
+      color: var(--gold); letter-spacing: -.02em;
+    }
+    .steps strong { font-weight: 500; color: var(--navy); font-size: 1.05rem; }
+    .steps .step-note {
+      display: block;
+      margin-top: 6px;
+      font-size: .88rem;
+      font-weight: 400;
+      color: var(--muted);
+      line-height: 1.4;
+    }
+
+    .quiet {
+      padding: 8px 0 32px;
+      text-align: center;
+    }
+    .quiet a {
+      color: var(--muted); text-decoration: none; font-size: .9rem;
+      letter-spacing: .02em;
+      border-bottom: 1px solid var(--line);
+    }
+    .quiet a:hover { color: var(--navy); }
+
+    .hero-ctas {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      width: 100%;
+    }
+    .btn-agenda {
+      font-size: .88rem;
+      font-weight: 500;
+      line-height: 1.35;
+      min-height: 0;
+      padding: 12px 18px;
+      text-wrap: balance;
+      max-width: 34ch;
+      white-space: normal;
+    }
+    .hero .btn-agenda, .hero .agenda-block { animation: rise .95s cubic-bezier(.22,1,.36,1) .64s both; }
+    .agenda-block {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      width: 100%;
+      max-width: 34ch;
+    }
+    .agenda-hours {
+      margin: 0;
+      font-size: .75rem;
+      line-height: 1.45;
+      color: var(--muted);
+      text-align: center;
+      max-width: 36ch;
+    }
+
+    .profile-grid { display: grid; gap: 16px; }
+    .profile-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      padding: 24px 22px 22px;
+      box-shadow: inset 0 1.5px 0 var(--gold);
+      display: flex;
+      flex-direction: column;
+    }
+    .profile-card h3 {
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 1.25rem;
+      font-weight: 580;
+      color: var(--navy);
+      margin: 0 0 10px;
+      letter-spacing: -.02em;
+    }
+    .profile-card p {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: .92rem;
+      line-height: 1.5;
+      flex: 1;
+    }
+    .profile-card .btn { align-self: start; min-height: 44px; padding: 8px 18px; font-size: .88rem; }
+
+    .why-grid { display: grid; gap: 22px; }
+    .why-item { padding: 4px 0 0; border-top: 1.5px solid var(--gold); }
+    .why-item h3 {
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 1.15rem;
+      font-weight: 580;
+      color: var(--navy);
+      margin: 16px 0 8px;
+      letter-spacing: -.02em;
+    }
+    .why-item p { margin: 0; color: var(--muted); font-size: .95rem; line-height: 1.55; }
+
+    .faq-list { margin: 0; }
+    .faq-list details { border-bottom: 1px solid var(--line); }
+    .faq-list summary {
+      cursor: pointer;
+      list-style: none;
+      padding: 16px 28px 16px 0;
+      font-weight: 500;
+      color: var(--navy);
+      font-size: 1rem;
+      line-height: 1.4;
+      position: relative;
+    }
+    .faq-list summary::-webkit-details-marker,
+    .faq-list summary::marker { display: none; content: none; }
+    .faq-list summary::after {
+      content: "+";
+      position: absolute;
+      right: 0;
+      top: 16px;
+      color: var(--gold);
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 1.25rem;
+      font-weight: 500;
+      line-height: 1;
+    }
+    .faq-list details[open] summary::after { content: "–"; }
+    .faq-list details p {
+      margin: 0 0 16px;
+      color: var(--muted);
+      font-size: .95rem;
+      line-height: 1.55;
+      max-width: 62ch;
+    }
+    .faq-list details a { color: var(--navy); }
+
+    /* Close */
+    .close {
+      text-align: center;
+      padding: 48px 0 96px;
+    }
+    .close .rule { margin: 0 auto 28px; }
+    .close .line {
+      font-family: "Fraunces", Georgia, serif;
+      font-size: clamp(1.45rem, 4.2vw, 2.15rem);
+      color: var(--navy); margin: 0 auto 16px; font-weight: 580;
+      letter-spacing: -.03em; text-wrap: balance;
+      max-width: 22ch; line-height: 1.25;
+    }
+    .close .motto {
+      margin: 0 auto 36px; color: var(--muted);
+      font-size: 1.05rem; font-style: italic;
+      font-family: "Fraunces", Georgia, serif; font-weight: 500;
+      max-width: 28ch;
+    }
+    .close .btns { display: grid; gap: 10px; justify-items: center; }
+
+    /* Footer */
+    footer.site {
+      background: var(--navy-deep); color: #C5CDD8;
+      padding: 48px 0 calc(32px + env(safe-area-inset-bottom) + 64px);
+    }
+    footer.site .foot-brand { margin-bottom: 28px; }
+    footer.site .foot-brand img { width: 200px; height: auto; }
+    footer.site .corretor { margin: 12px 0 0; font-size: .88rem; color: #9AA6B8; }
+    .foot-grid { display: grid; gap: 8px; margin: 0 0 8px; font-size: .92rem; }
+    footer.site a { color: #fff; text-decoration: none; }
+    footer.site a:hover { color: var(--gold); }
+    .legal { margin: 28px 0 0; font-size: .75rem; color: #8B97A8; max-width: 62ch; }
+    .legal p { margin: 0 0 8px; }
+
+    .fab {
+      position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom));
+      z-index: 50;
+      width: 54px; height: 54px; border-radius: 50%;
+      background: var(--wa); color: #fff;
+      display: grid; place-items: center;
+      box-shadow: 0 8px 20px rgba(14,122,87,.28);
+      text-decoration: none;
+    }
+    .fab span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+    @media (max-height: 740px) and (max-width: 719px) {
+      .hero { padding-top: 28px; }
+      .hero-logo, .hero-logo img { width: 220px; }
+      .hero-logo { margin: 0 auto; }
+      .hero-inner { gap: 16px; padding-bottom: 16px; }
+      .hero h1 { font-size: 1.55rem; }
+      .hero .lead { font-size: .95rem; }
+    }
+
+    @media (max-width: 719px) {
+      .hero { padding: 28px 0 24px; }
+      .hero-stage { gap: 16px; }
+      .hero-inner { gap: 18px; }
+      .hero-ctas {
+        margin-top: 8px;
+        padding-bottom: calc(72px + env(safe-area-inset-bottom));
+      }
+      .agenda-hours {
+        max-width: 100%;
+        padding-right: 64px;
+        box-sizing: border-box;
+      }
+    }
+
+    @media (min-width: 720px) {
+      .fab { display: none; }
+      header.site { display: block; }
+      nav.desk { display: flex; }
+      .head { justify-content: flex-start; gap: 36px; padding: 22px 0; }
+      .hero {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        padding: 72px 0 48px;
+      }
+      .hero-stage {
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 24px;
+      }
+      .hero-top {
+        gap: 24px;
+      }
+      .hero-logo { margin: 0 auto; width: 380px; }
+      .hero-logo img { width: 380px; }
+      .hero-inner {
+        align-items: center;
+        text-align: center;
+        justify-content: flex-start;
+        min-height: auto;
+        padding-bottom: 0;
+        gap: 0;
+        flex: 0 0 auto;
+        width: 100%;
+      }
+      .hero-video { max-width: 816px; }
+      .btn-familia { max-width: 816px; width: auto; padding: 16px 28px; }
+      .hero-photo {
+        width: auto;
+        max-width: 504px;
+        flex: 0 0 auto;
+      }
+      .hero-photo img {
+        width: auto;
+        height: auto;
+        max-width: 504px;
+        max-height: calc(100vh - 160px);
+      }
+      .hero h1 { margin-left: auto; margin-right: auto; font-size: clamp(2.5rem, 4.1vw, 3.25rem); }
+      .hero .lead { margin: 0 auto 32px; font-size: 1.08rem; }
+      .offers { padding: 96px 0 32px; }
+      .offer-grid { grid-template-columns: 1fr 1fr; gap: 28px; }
+      .offer { padding: 0 0 36px; }
+      .offer-photo img { height: 240px; }
+      .offer-body { padding: 36px 40px 0; }
+      .atmosphere img { height: 360px; }
+      .offer h2 { font-size: 1.75rem; }
+      .partners { padding: 72px 0; }
+      .logo-row img { height: 44px; }
+      .logo-row img.azos { height: 38px; }
+      .editorial { padding: 16px 0 40px; }
+      .edit-grid { grid-template-columns: 1fr 1fr; gap: 24px; }
+      .edit-card img { height: 340px; }
+      .edit-grid .edit-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+      .block { padding: 72px 0; }
+      .who-list { grid-template-columns: 1fr 1fr 1fr; }
+      .cov-grid { grid-template-columns: 1fr 1fr 1fr 1fr; gap: 28px 24px; }
+      .steps { grid-template-columns: 1fr 1fr 1fr; gap: 0 40px; }
+      .steps li {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        padding: 0;
+        border: 0;
+        border-top: 1.5px solid var(--gold);
+        padding-top: 24px;
+      }
+      .steps li:last-child { border-bottom: 0; }
+      .steps li::before { font-size: 1.4rem; }
+      .close { padding: 72px 0 120px; }
+      .close .btns { grid-template-columns: auto auto; justify-content: center; gap: 14px; }
+      .close .agenda-block { grid-column: 1 / -1; max-width: 42ch; margin-inline: auto; }
+      .hero-ctas { align-items: center; }
+      .hero-ctas .agenda-block { align-items: center; }
+      .hero-ctas .agenda-hours { text-align: center; }
+      .profile-grid { grid-template-columns: 1fr 1fr 1fr; gap: 24px; }
+      .why-grid { grid-template-columns: 1fr 1fr 1fr; gap: 28px 32px; }
+      nav.desk { gap: 22px; flex-wrap: wrap; }
+      footer.site { padding: 64px 0 48px; }
+      footer.site .foot-brand img { width: 220px; }
+    }
+
+    .btn-familia { display:flex; flex-direction:column; align-items:center; gap:10px; box-shadow:0 6px 18px rgba(37,211,102,.35); }
+    .btn-familia .wa-row { display:flex; align-items:center; gap:12px; text-align:left; }
+    .btn-familia .wa-ico { flex:0 0 auto; }
+    .btn-familia .wa-cta { display:inline-block; background:#fff; color:#128c3e; font-weight:800; font-size:.92rem; padding:8px 18px; border-radius:999px; }
+    .siga-korai { width:100%; max-width:840px; margin:18px auto 0; text-align:center; }
+    .siga-korai p { margin:0 0 10px; font-weight:700; color:var(--ink, #1d2b44); font-size:.95rem; }
+    .siga-links { display:flex; flex-wrap:wrap; justify-content:center; gap:10px; }
+    .siga-links a { display:inline-flex; align-items:center; gap:7px; padding:9px 14px; border:1.5px solid #2f5aa8; color:#2f5aa8; border-radius:999px; font-weight:600; font-size:.88rem; text-decoration:none; background:#fff; }
+    .siga-links a:hover { background:#2f5aa8; color:#fff; }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "InsuranceAgency",
+    "name": "Korai Seguros",
+    "telephone": "+5512992097388",
+    "email": "koraiseguros@gmail.com",
+    "areaServed": "BR",
+    "sameAs": ["https://www.instagram.com/koraiseguros","https://www.facebook.com/profile.php?id=61558181186282","https://www.tiktok.com/@korai.seguros.corr","https://www.kwai.com/@koraiseguros"],
+    "employee": {
+      "@type": "Person",
+      "name": "Augusto Roberto Debiage Fukimoto",
+      "jobTitle": "Corretor de seguros"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <header class="site" id="topo">
+    <div class="wrap head">
+      <nav class="desk" aria-label="Seções">
+        <a href="#para-voce">Para você</a>
+        <a href="#para-empresa">Para sua empresa</a>
+        <a href="#perfis">Perfis</a>
+        <a href="#coberturas">Coberturas</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" aria-labelledby="titulo-hero">
+      <div class="wrap hero-stage">
+        <div class="hero-top">
+        <a class="hero-logo" href="#topo">
+          <img src="img/logo-korai-lockup.webp" width="777" height="285" alt="Korai Seguros">
+        </a>
+        <div class="hero-media">
+          <div class="hero-video">
+            <video width="1080" height="608" playsinline controls preload="metadata" poster="img/abertura-poster.jpg" aria-label="Vídeo de abertura da Korai Seguros">
+              <source src="img/abertura.mp4" type="video/mp4">
+            </video>
+          </div>
+          <a class="btn btn-wa btn-familia" href="https://wa.me/5512992097388?text=Ol%C3%A1%21%20Vim%20pela%20landing%20da%20Korai%20e%20quero%20uma%20cota%C3%A7%C3%A3o%20de%20seguro.%20Tenho%20interesse%20em%3A%20%28%20%29%20vida%20individual%20%28%20%29%20vida%20empresarial%0A%0AEssas%20perguntas%20servem%20para%20a%20consultoria%20gratuita%20buscar%20as%20melhores%20op%C3%A7%C3%B5es%3A%0A%0ASe%20for%20para%20mim%3A%0A-%20Nome%20e%20cidade%3A%0A-%20Idade%3A%0A-%20Profiss%C3%A3o%3A%0A-%20Filhos%2Fdependentes%3A%0A-%20Melhor%20dia%20e%20hor%C3%A1rio%3A%0A%0ASe%20for%20para%20a%20empresa%3A%0A-%20Empresa%3A%0A-%20N%C2%BA%20de%20pessoas%3A%0A-%20Melhor%20hor%C3%A1rio%3A"><span class="wa-row"><svg class="wa-ico" width="30" height="30" viewBox="0 0 32 32" aria-hidden="true" fill="currentColor"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.2c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm0 23.2c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.3 1.3-4-.3-.4c-1.1-1.7-1.7-3.7-1.7-5.7C5.4 9.8 10.2 5.1 16 5.1s10.6 4.7 10.6 10.5S21.8 26.200 16 26.2zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.200 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg><span class="wa-txt">Quero minha consultoria gratuita em seguros para proteger quem eu amo! A minha família e meu patrimônio!</span></span><span class="wa-cta">Clique aqui e fale no WhatsApp</span></a>
+          <div class="siga-korai"><p>Siga a Korai Seguros nas redes</p><div class="siga-links"><a href="https://www.instagram.com/koraiseguros" target="_blank" rel="noopener noreferrer" aria-label="Instagram da Korai Seguros"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span>Instagram</span></a><a href="https://www.facebook.com/profile.php?id=61558181186282" target="_blank" rel="noopener noreferrer" aria-label="Facebook da Korai Seguros"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2.5A3.5 3.5 0 0 0 9 6.5V9H7v3h2v9h3v-9h2.5l.5-3h-3V7a1 1 0 0 1 1-1h2z"/></svg><span>Facebook</span></a><a href="https://www.tiktok.com/@korai.seguros.corr" target="_blank" rel="noopener noreferrer" aria-label="TikTok da Korai Seguros"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3-3.46"/><path d="M14 3c.5 2.6 2.3 4.3 5 4.5"/></svg><span>TikTok</span></a><a href="https://www.kwai.com/@koraiseguros" target="_blank" rel="noopener noreferrer" aria-label="Kwai da Korai Seguros"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="3"/><path d="m16 10 5-3v10l-5-3z"/></svg><span>Kwai</span></a></div></div>
+        </div>
+        </div>
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <span class="rule" aria-hidden="true"></span>
+            <p class="kicker">Seguro de vida</p>
+            <h1 id="titulo-hero">Se você parar de trabalhar amanhã, quem paga as contas?</h1>
+            <p class="lead">Consultoria gratuita em seguros de vida, entre outros benefícios, e consórcios, para você ou para a sua empresa!</p>
+          </div>
+          <div class="hero-ctas">
+            <div class="agenda-block">
+              <a class="btn btn-line btn-agenda" data-agenda href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0FesYQ-jqAAyN9j8XENL_C7fIwui_w7Sd4ec4OY8SmBX63THj448hMxafUBCrdy1UzATALx2pD" target="_blank" rel="noopener noreferrer">Agende sua reunião com o Corretor/Consultor especialista que vai te acompanhar em todos os momentos!</a>
+              <p class="agenda-hours">Seg a qui, das 18h30 às 23h30; sáb e dom, das 8h às 22h. Online, pelo Google Meet.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="guta-band" aria-label="Guta, da Korai Seguros">
+      <div class="wrap">
+        <figure class="hero-photo">
+          <picture>
+            <source srcset="img/hero-guta.webp" type="image/webp">
+            <img src="img/hero-guta.jpg" width="1008" height="1792" alt="Guta, da Korai Seguros">
+          </picture>
+        </figure>
+      </div>
+    </section>
+
+    <section class="offers" aria-label="Tipos de seguro de vida">
+      <div class="wrap offer-grid">
+        <article class="offer reveal" id="para-voce">
+          <figure class="offer-photo">
+            <picture>
+              <source srcset="img/editorial-casal.webp" type="image/webp">
+              <img src="img/editorial-casal.jpg" width="1280" height="720" alt="Casal em um momento tranquilo em casa">
+            </picture>
+          </figure>
+          <div class="offer-body">
+            <div class="icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 5.6-7 10-7 10z"/></svg>
+            </div>
+            <h2>Seguro de vida para você</h2>
+            <p>Proteção sob medida para a sua renda e a sua família, com contratação digital, na maioria dos casos sem exame, dependendo da seguradora e do capital.</p>
+            <p class="price-anchor">Seguro de vida a partir de <span data-preco="pessoaFisicaMes">R$ 29,90</span>/mês</p>
+            <p class="price-note">O custo varia conforme o seu perfil e as coberturas que você realmente precisa.</p>
+            <p class="consult">Faça sua consultoria gratuita para saber suas reais necessidades de proteção financeira e familiar, tanto na sua falta quanto em vida, pois a Korai está em todos os momentos. Deixe-nos ser a corretora da sua vida!</p>
+            <a class="btn btn-wa" href="https://wa.me/5512992097388?text=Ol%C3%A1%21%20Vim%20pela%20landing%20da%20Korai%20e%20quero%20cotar%20%2Aseguro%20de%20vida%20individual%2A%20%28para%20mim%29.%0A%0AEssas%20perguntas%20servem%20para%20a%20consultoria%20gratuita%20buscar%20as%20melhores%20op%C3%A7%C3%B5es%3A%0A-%20Nome%20e%20cidade%3A%0A-%20Idade%3A%0A-%20Profiss%C3%A3o%3A%0A-%20Filhos%2Fdependentes%3A%0A-%20Melhor%20dia%20e%20hor%C3%A1rio%3A">Quero para mim</a>
+          </div>
+        </article>
+        <article class="offer reveal d1" id="para-empresa">
+          <figure class="offer-photo">
+            <picture>
+              <source srcset="img/editorial-negocio.webp" type="image/webp">
+              <img src="img/editorial-negocio.jpg" width="1280" height="720" alt="Empreendedores em um ateliê iluminado">
+            </picture>
+          </figure>
+          <div class="offer-body">
+            <div class="icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V8l8-4 8 4v13"/><path d="M9 21v-6h6v6"/><path d="M9 10h.01M15 10h.01M12 10h.01"/></svg>
+            </div>
+            <h2>Seguro de vida empresarial</h2>
+            <p>Vida em grupo para colaboradores e sócios, com a Porto ou a Tokio Marine — para empresas de todos os tamanhos, consulte o mínimo de vidas.</p>
+            <p class="price-anchor">Seguro para empresas a partir de <span data-preco="empresarialMes">R$ 19,90</span>/mês</p>
+            <p class="price-note">Pode variar conforme as coberturas contratadas e outros fatores. Saiba mais com a nossa consultoria gratuita!</p>
+            <p class="consult">Faça sua consultoria gratuita para saber as reais necessidades de proteção financeira do seu negócio, tanto na falta de alguém quanto em vida, pois a Korai está em todos os momentos. Deixe-nos ser a corretora da sua vida!</p>
+            <a class="btn btn-line" href="https://wa.me/5512992097388?text=Ol%C3%A1%21%20Vim%20pela%20landing%20da%20Korai%20e%20quero%20cotar%20%2Aseguro%20de%20vida%20empresarial%2A%20%28para%20minha%20empresa%29.%0A%0AEssas%20perguntas%20servem%20para%20a%20consultoria%20gratuita%20buscar%20as%20melhores%20op%C3%A7%C3%B5es%3A%0A-%20Empresa%3A%0A-%20N%C2%BA%20de%20pessoas%3A%0A-%20Melhor%20hor%C3%A1rio%3A">Quero para a empresa</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="partners" aria-labelledby="parceiras">
+      <div class="wrap reveal">
+        <p class="kicker" id="parceiras">Seguradoras parceiras</p>
+        <span class="rule" aria-hidden="true"></span>
+        <div class="logo-row">
+          <img src="img/parceiras/porto.webp" alt="Porto" height="44" width="193">
+          <img src="img/parceiras/tokio.webp" alt="Tokio Marine Seguradora" height="44" width="189">
+          <img class="azos" src="img/parceiras/azos.webp" alt="Azos" height="38" width="184">
+        </div>
+        <p class="note">Página da Korai Seguros, corretora independente. A vida em grupo é com a Porto ou a Tokio Marine; a Azos é parceira no seguro de vida individual.</p>
+      </div>
+    </section>
+
+    <section class="editorial" aria-label="Para a família e para a empresa">
+      <div class="wrap edit-grid">
+        <figure class="edit-card reveal">
+          <picture>
+            <source srcset="img/editorial-familia.webp" type="image/webp">
+            <img src="img/editorial-familia.jpg" width="1280" height="720" alt="Família em um momento calmo, em casa">
+          </picture>
+          <figcaption>
+            <p class="kicker">Para você</p>
+            <p>A proteção da renda e de quem você ama.</p>
+          </figcaption>
+        </figure>
+        <figure class="edit-card reveal d1">
+          <picture>
+            <source srcset="img/editorial-pai.webp" type="image/webp">
+            <img src="img/editorial-pai.jpg" width="1280" height="720" alt="Pai e filha em um momento afetivo em casa">
+          </picture>
+          <figcaption>
+            <p class="kicker">Para você</p>
+            <p>O cuidado com quem caminha ao seu lado.</p>
+          </figcaption>
+        </figure>
+        <figure class="edit-card reveal">
+          <picture>
+            <source srcset="img/editorial-empresa.webp" type="image/webp">
+            <img src="img/editorial-empresa.jpg" width="1280" height="720" alt="Reunião de trabalho em um escritório sereno">
+          </picture>
+          <figcaption>
+            <p class="kicker">Para a sua empresa</p>
+            <p>Vida em grupo para quem constrói com você.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="block" id="perfis" aria-labelledby="titulo-perfis">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="kicker">Para cada perfil</p>
+          <h2 class="sec-title" id="titulo-perfis">Encontre o caminho certo para você</h2>
+          <p class="sec-sub">A Korai compara opções com a Porto, a Tokio Marine e a Azos no seguro de vida individual. A vida em grupo é com a Porto ou a Tokio Marine.</p>
+        </div>
+        <div class="profile-grid">
+        <article class="profile-card reveal">
+          <h3>Jovens</h3>
+          <p>Comece a proteger a sua renda cedo, com uma consultoria que compara as opções para o seu momento.</p>
+          <a class="btn btn-wa" href="https://wa.me/5512992097388?text=Ol%C3%A1%21%20Vim%20pela%20landing%20da%20Korai%20e%20quero%20cotar%20%2Aseguro%20de%20vida%20individual%2A%20para%20o%20perfil%3A%20Jovens.%0A%0AEssas%20perguntas%20servem%20para%20a%20consultoria%20gratuita%20buscar%20as%20melhores%20op%C3%A7%C3%B5es%3A%0A-%20Nome%20e%20cidade%3A%0A-%20Idade%3A%0A-%20Profiss%C3%A3o%3A%0A-%20Filhos%2Fdependentes%3A%0A-%20Melhor%20dia%20e%20hor%C3%A1rio%3A">Quero para o perfil jovens</a>
+        </article>
+        <article class="profile-card reveal d1">
+          <h3>Famílias</h3>
+          <p>Proteção para quem depende da sua renda, tanto na sua falta quanto em vida.</p>
+          <a class="btn btn-wa" href="https://wa.me/5512992097388?text=Ol%C3%A1%21%20Vim%20pela%20landing%20da%20Korai%20e%20quero%20cotar%20%2Aseguro%20de%20vida%20individual%2A%20para%20o%20perfil%3A%20Fam%C3%ADlias.%0A%0AEssas%20perguntas%20servem%20para%20a%20consultoria%20gratuita%20buscar%20as%20melhores%20op%C3%A7%C3%B5es%3A%0A-%20Nome%20e%20cidade%3A%0A-%20Idade%3A%0A-%20Profiss%C3%A3o%3A%0A-%20Filhos%2Fdependentes%3A%0A-%20Melhor%20dia%20e%20hor%C3%A1rio%3A">Quero para o perfil famílias</a>
+        </article>
+        <article class="profile-card reveal d2">
+          <h3>Autônomos</h3>
+          <p>Para quem vive da própria renda e não tem um plano oferecido pela empresa.</p>
+          <a class="btn btn-wa" href="https://wa.me/5512992097388?text=Ol%C3%A1%21%20Vim%20pela%20landing%20da%20Korai%20e%20quero%20cotar%20%2Aseguro%20de%20vida%20individual%2A%20para%20o%20perfil%3A%20Aut%C3%B4nomos.%0A%0AEssas%20perguntas%20servem%20para%20a%20consultoria%20gratuita%20buscar%20as%20melhores%20op%C3%A7%C3%B5es%3A%0A-%20Nome%20e%20cidade%3A%0A-%20Idade%3A%0A-%20Profiss%C3%A3o%3A%0A-%20Filhos%2Fdependentes%3A%0A-%20Melhor%20dia%20e%20hor%C3%A1rio%3A">Quero para o perfil autônomos</a>
+        </article>
+        <article class="profile-card reveal">
+          <h3>Empresários</h3>
+          <p>Proteção para o sócio e para o que vocês construíram juntos.</p>
+          <a class="btn btn-wa" href="https://wa.me/5512992097388?text=Ol%C3%A1%21%20Vim%20pela%20landing%20da%20Korai%20e%20quero%20cotar%20%2Aseguro%20de%20vida%20individual%2A%20para%20o%20perfil%3A%20Empres%C3%A1rios.%0A%0AEssas%20perguntas%20servem%20para%20a%20consultoria%20gratuita%20buscar%20as%20melhores%20op%C3%A7%C3%B5es%3A%0A-%20Nome%20e%20cidade%3A%0A-%20Idade%3A%0A-%20Profiss%C3%A3o%3A%0A-%20Filhos%2Fdependentes%3A%0A-%20Melhor%20dia%20e%20hor%C3%A1rio%3A">Quero para o perfil empresários</a>
+        </article>
+        <article class="profile-card reveal d1">
+          <h3>50+</h3>
+          <p>Revisar ou começar a proteção. A aceitação depende de cada seguradora — consulte aceitação.</p>
+          <a class="btn btn-wa" href="https://wa.me/5512992097388?text=Ol%C3%A1%21%20Vim%20pela%20landing%20da%20Korai%20e%20quero%20cotar%20%2Aseguro%20de%20vida%20individual%2A%20para%20o%20perfil%3A%2050%2B.%0A%0AEssas%20perguntas%20servem%20para%20a%20consultoria%20gratuita%20buscar%20as%20melhores%20op%C3%A7%C3%B5es%3A%0A-%20Nome%20e%20cidade%3A%0A-%20Idade%3A%0A-%20Profiss%C3%A3o%3A%0A-%20Filhos%2Fdependentes%3A%0A-%20Melhor%20dia%20e%20hor%C3%A1rio%3A">Quero para o perfil 50+</a>
+        </article>
+        <article class="profile-card reveal d2">
+          <h3>Empresas</h3>
+          <p>Vida em grupo para colaboradores e sócios, com a Porto ou a Tokio Marine — para empresas de todos os tamanhos, consulte o mínimo de vidas.</p>
+          <a class="btn btn-wa" href="https://wa.me/5512992097388?text=Ol%C3%A1%21%20Vim%20pela%20landing%20da%20Korai%20e%20quero%20cotar%20%2Aseguro%20de%20vida%20empresarial%2A%20%28vida%20em%20grupo%29%20para%20o%20perfil%3A%20Empresas.%0A%0AEssas%20perguntas%20servem%20para%20a%20consultoria%20gratuita%20buscar%20as%20melhores%20op%C3%A7%C3%B5es%3A%0A-%20Empresa%3A%0A-%20N%C2%BA%20de%20pessoas%3A%0A-%20Melhor%20hor%C3%A1rio%3A">Quero para o perfil empresas</a>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="por-que-corretor" aria-labelledby="titulo-corretor">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="kicker">Por que com um corretor</p>
+          <h2 class="sec-title" id="titulo-corretor">Alguém do seu lado, não da seguradora</h2>
+          <p class="sec-sub">A Korai é uma corretora independente. A consultoria é gratuita.</p>
+        </div>
+        <div class="why-grid">
+          <article class="why-item reveal">
+            <h3>Consultoria gratuita</h3>
+            <p>Conversamos sobre o que você realmente precisa, para você ou para a sua empresa, antes de qualquer contratação.</p>
+          </article>
+          <article class="why-item reveal d1">
+            <h3>Comparação entre seguradoras</h3>
+            <p>No individual, comparamos opções com a Porto, a Tokio Marine e a Azos. A vida em grupo é com a Porto ou a Tokio Marine.</p>
+          </article>
+          <article class="why-item reveal d2">
+            <h3>Acompanhamento depois</h3>
+            <p>Seguimos com você depois da contratação, inclusive se houver um sinistro.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="coberturas" aria-labelledby="titulo-coberturas">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="kicker">A apólice</p>
+          <h2 class="sec-title" id="titulo-coberturas">Coberturas</h2>
+          <p class="sec-sub">O que a apólice individual pode incluir, conforme o plano escolhido.</p>
+        </div>
+        <ul class="cov-grid reveal d1">
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 7v6c0 5 3.2 7.8 7 9 3.8-1.2 7-4 7-9V7l-7-4z"/></svg> Morte</li>
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg> Invalidez</li>
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 5.6-7 10-7 10z"/></svg> Doenças graves</li>
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16M6 16V8a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8"/><path d="M9 16v-4h6v4"/></svg> Renda por afastamento</li>
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11h18M5 11V8h14v3M7 11v7M17 11v7M5 18h14"/></svg> Diária de internação</li>
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 5v2M12 17v2M5 12H7M17 12h2M7 7l1.5 1.5M15.5 15.5 17 17M17 7l-1.5 1.5M7 17l1.5-1.5"/></svg> Cirurgias</li>
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 14 4 18l2 2 4-4"/><path d="M14 6h6v6"/><path d="m20 6-7 7"/></svg> Fraturas</li>
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16M6 20V9l6-4 6 4v11"/><path d="M10 20v-6h4v6"/></svg> Funeral</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" id="como-funciona" aria-labelledby="titulo-passos">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="kicker">O caminho</p>
+          <h2 class="sec-title" id="titulo-passos">Como funciona</h2>
+          <p class="sec-sub">No seguro de vida individual, o caminho é curto e digital.</p>
+        </div>
+        <ol class="steps reveal d1">
+          <li><strong>Conversa no WhatsApp</strong></li>
+          <li><strong>Cotação personalizada</strong></li>
+          <li><strong>Contratação digital</strong><span class="step-note">Na maioria dos casos sem exame, dependendo da seguradora e do capital.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="block" id="duvidas" aria-labelledby="titulo-faq">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="kicker">Dúvidas frequentes</p>
+          <h2 class="sec-title" id="titulo-faq">Perguntas curtas, respostas honestas</h2>
+          <p class="sec-sub">Se a sua dúvida não estiver aqui, chame no WhatsApp.</p>
+        </div>
+        <div class="faq-list reveal d1">
+          <details>
+            <summary>Quanto custa o seguro de vida?</summary>
+            <p>O seguro de vida individual começa a partir de R$ 29,90/mês. O seguro para empresas começa a partir de R$ 19,90/mês. O custo varia conforme o seu perfil, as coberturas contratadas e outros fatores. O valor certo sai na consultoria gratuita. <a href="https://wa.me/5512992097388?text=Ol%C3%A1%21%20Vim%20pela%20landing%20da%20Korai%20e%20quero%20uma%20cota%C3%A7%C3%A3o%20de%20seguro.%20Tenho%20interesse%20em%3A%20%28%20%29%20vida%20individual%20%28%20%29%20vida%20empresarial%0A%0AEssas%20perguntas%20servem%20para%20a%20consultoria%20gratuita%20buscar%20as%20melhores%20op%C3%A7%C3%B5es%3A%0A%0ASe%20for%20para%20mim%3A%0A-%20Nome%20e%20cidade%3A%0A-%20Idade%3A%0A-%20Profiss%C3%A3o%3A%0A-%20Filhos%2Fdependentes%3A%0A-%20Melhor%20dia%20e%20hor%C3%A1rio%3A%0A%0ASe%20for%20para%20a%20empresa%3A%0A-%20Empresa%3A%0A-%20N%C2%BA%20de%20pessoas%3A%0A-%20Melhor%20hor%C3%A1rio%3A">Chame no WhatsApp</a>.</p>
+          </details>
+          <details>
+            <summary>Preciso fazer exame médico?</summary>
+            <p>Na maioria dos casos não há exame, dependendo da seguradora e do capital. Isso é analisado na consultoria, com as regras de cada plano.</p>
+          </details>
+          <details>
+            <summary>Serve para quem tem mais de 50 anos ou alguma condição de saúde?</summary>
+            <p>Pode ser possível, mas a aceitação depende de cada seguradora. Consulte aceitação com a gente, sem compromisso. <a href="https://wa.me/5512992097388?text=Ol%C3%A1%21%20Vim%20pela%20landing%20da%20Korai%20e%20quero%20cotar%20%2Aseguro%20de%20vida%20individual%2A%20para%20o%20perfil%3A%2050%2B.%0A%0AEssas%20perguntas%20servem%20para%20a%20consultoria%20gratuita%20buscar%20as%20melhores%20op%C3%A7%C3%B5es%3A%0A-%20Nome%20e%20cidade%3A%0A-%20Idade%3A%0A-%20Profiss%C3%A3o%3A%0A-%20Filhos%2Fdependentes%3A%0A-%20Melhor%20dia%20e%20hor%C3%A1rio%3A">Falar no WhatsApp sobre o perfil 50+</a>.</p>
+          </details>
+          <details>
+            <summary>Quem recebe o benefício?</summary>
+            <p>As pessoas que você indicar como beneficiárias na apólice. Ajustamos isso juntos na consultoria.</p>
+          </details>
+          <details>
+            <summary>Tem carência?</summary>
+            <p>As carências, quando houver, constam nas condições gerais de cada seguradora e cobertura. Explicamos as regras do plano escolhido na consultoria.</p>
+          </details>
+          <details>
+            <summary>Como funciona o seguro para empresas?</summary>
+            <p>É vida em grupo para colaboradores e sócios, com a Porto ou a Tokio Marine — para empresas de todos os tamanhos, consulte o mínimo de vidas. A cotação começa a partir de R$ 19,90/mês e pode variar conforme as coberturas e outros fatores. <a href="https://wa.me/5512992097388?text=Ol%C3%A1%21%20Vim%20pela%20landing%20da%20Korai%20e%20quero%20cotar%20%2Aseguro%20de%20vida%20empresarial%2A%20%28para%20minha%20empresa%29.%0A%0AEssas%20perguntas%20servem%20para%20a%20consultoria%20gratuita%20buscar%20as%20melhores%20op%C3%A7%C3%B5es%3A%0A-%20Empresa%3A%0A-%20N%C2%BA%20de%20pessoas%3A%0A-%20Melhor%20hor%C3%A1rio%3A">Quero para a empresa</a>.</p>
+          </details>
+          <details>
+            <summary>Por que fazer com um corretor?</summary>
+            <p>A consultoria é gratuita. Comparamos opções e acompanhamos você depois da contratação, inclusive no sinistro. <a href="https://wa.me/5512992097388?text=Ol%C3%A1%21%20Vim%20pela%20landing%20da%20Korai%20e%20quero%20uma%20cota%C3%A7%C3%A3o%20de%20seguro.%20Tenho%20interesse%20em%3A%20%28%20%29%20vida%20individual%20%28%20%29%20vida%20empresarial%0A%0AEssas%20perguntas%20servem%20para%20a%20consultoria%20gratuita%20buscar%20as%20melhores%20op%C3%A7%C3%B5es%3A%0A%0ASe%20for%20para%20mim%3A%0A-%20Nome%20e%20cidade%3A%0A-%20Idade%3A%0A-%20Profiss%C3%A3o%3A%0A-%20Filhos%2Fdependentes%3A%0A-%20Melhor%20dia%20e%20hor%C3%A1rio%3A%0A%0ASe%20for%20para%20a%20empresa%3A%0A-%20Empresa%3A%0A-%20N%C2%BA%20de%20pessoas%3A%0A-%20Melhor%20hor%C3%A1rio%3A">Quer que a gente calcule para você? Chame no WhatsApp</a>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <p class="quiet wrap"><a href="https://wa.me/5512992097388?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Korai%20e%20quero%20uma%20consultoria%20gratuita%20de%20seguro%20para%20o%20meu%20estabelecimento.">Também protegemos o seu estabelecimento</a></p>
+
+    <figure class="atmosphere reveal" aria-hidden="true">
+      <picture>
+        <source srcset="img/editorial-atmosfera.webp" type="image/webp">
+        <img src="img/editorial-atmosfera.jpg" width="1280" height="720" alt="">
+      </picture>
+    </figure>
+
+    <section class="close" aria-labelledby="titulo-fecho">
+      <div class="wrap reveal">
+        <span class="rule" aria-hidden="true"></span>
+        <p class="line" id="titulo-fecho">Custa menos do que você imagina. Peça sua consultoria gratuita.</p>
+        <p class="motto">Deixe a Korai Seguros ser a corretora da sua vida.</p>
+        <div class="btns">
+          <a class="btn btn-wa" href="https://wa.me/5512992097388?text=Ol%C3%A1%21%20Vim%20pela%20landing%20da%20Korai%20e%20quero%20cotar%20%2Aseguro%20de%20vida%20individual%2A%20%28para%20mim%29.%0A%0AEssas%20perguntas%20servem%20para%20a%20consultoria%20gratuita%20buscar%20as%20melhores%20op%C3%A7%C3%B5es%3A%0A-%20Nome%20e%20cidade%3A%0A-%20Idade%3A%0A-%20Profiss%C3%A3o%3A%0A-%20Filhos%2Fdependentes%3A%0A-%20Melhor%20dia%20e%20hor%C3%A1rio%3A">Para mim</a>
+          <a class="btn btn-line" href="https://wa.me/5512992097388?text=Ol%C3%A1%21%20Vim%20pela%20landing%20da%20Korai%20e%20quero%20cotar%20%2Aseguro%20de%20vida%20empresarial%2A%20%28para%20minha%20empresa%29.%0A%0AEssas%20perguntas%20servem%20para%20a%20consultoria%20gratuita%20buscar%20as%20melhores%20op%C3%A7%C3%B5es%3A%0A-%20Empresa%3A%0A-%20N%C2%BA%20de%20pessoas%3A%0A-%20Melhor%20hor%C3%A1rio%3A">Para a empresa</a>
+          <div class="agenda-block">
+          <a class="btn btn-line btn-agenda" data-agenda href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0FesYQ-jqAAyN9j8XENL_C7fIwui_w7Sd4ec4OY8SmBX63THj448hMxafUBCrdy1UzATALx2pD" target="_blank" rel="noopener noreferrer">Agende sua reunião com o Corretor/Consultor especialista que vai te acompanhar em todos os momentos!</a>
+          <p class="agenda-hours">Seg a qui, das 18h30 às 23h30; sáb e dom, das 8h às 22h. Online, pelo Google Meet.</p>
+        </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <div class="foot-brand">
+        <img src="img/logo-korai-lockup-dark.webp" width="777" height="285" alt="Korai Seguros">
+        <p class="corretor">Augusto Roberto Debiage Fukimoto, corretor de seguros</p>
+      </div>
+      <div class="foot-grid">
+        <div>WhatsApp: <a href="https://wa.me/5512992097388?text=Ol%C3%A1%21%20Vim%20pela%20landing%20da%20Korai%20e%20quero%20uma%20cota%C3%A7%C3%A3o%20de%20seguro.%20Tenho%20interesse%20em%3A%20%28%20%29%20vida%20individual%20%28%20%29%20vida%20empresarial%0A%0AEssas%20perguntas%20servem%20para%20a%20consultoria%20gratuita%20buscar%20as%20melhores%20op%C3%A7%C3%B5es%3A%0A%0ASe%20for%20para%20mim%3A%0A-%20Nome%20e%20cidade%3A%0A-%20Idade%3A%0A-%20Profiss%C3%A3o%3A%0A-%20Filhos%2Fdependentes%3A%0A-%20Melhor%20dia%20e%20hor%C3%A1rio%3A%0A%0ASe%20for%20para%20a%20empresa%3A%0A-%20Empresa%3A%0A-%20N%C2%BA%20de%20pessoas%3A%0A-%20Melhor%20hor%C3%A1rio%3A">(12) 99209-7388</a></div>
+        <div>Instagram: <a href="https://www.instagram.com/koraiseguros" rel="noopener noreferrer" target="_blank">@koraiseguros</a></div>
+        <div>Facebook: <a href="https://www.facebook.com/profile.php?id=61558181186282" rel="noopener noreferrer" target="_blank">Korai Seguros Corretora</a> · TikTok: <a href="https://www.tiktok.com/@korai.seguros.corr" rel="noopener noreferrer" target="_blank">@korai.seguros.corr</a> · Kwai: <a href="https://www.kwai.com/@koraiseguros" rel="noopener noreferrer" target="_blank">@koraiseguros</a></div>
+        <div>E-mail: <a href="mailto:koraiseguros@gmail.com">koraiseguros@gmail.com</a></div>
+      </div>
+      <div class="legal">
+        <p>Este site não coleta dados em formulário. O contato é feito por você, pelo WhatsApp, Instagram ou e-mail, nos termos da LGPD.</p>
+        <p>Coberturas, carências e o aceite da proposta dependem das condições gerais e da análise de cada seguradora. Esta página não é um canal oficial das seguradoras parceiras.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a class="fab" href="https://wa.me/5512992097388?text=Ol%C3%A1%21%20Vim%20pela%20landing%20da%20Korai%20e%20quero%20uma%20cota%C3%A7%C3%A3o%20de%20seguro.%20Tenho%20interesse%20em%3A%20%28%20%29%20vida%20individual%20%28%20%29%20vida%20empresarial%0A%0AEssas%20perguntas%20servem%20para%20a%20consultoria%20gratuita%20buscar%20as%20melhores%20op%C3%A7%C3%B5es%3A%0A%0ASe%20for%20para%20mim%3A%0A-%20Nome%20e%20cidade%3A%0A-%20Idade%3A%0A-%20Profiss%C3%A3o%3A%0A-%20Filhos%2Fdependentes%3A%0A-%20Melhor%20dia%20e%20hor%C3%A1rio%3A%0A%0ASe%20for%20para%20a%20empresa%3A%0A-%20Empresa%3A%0A-%20N%C2%BA%20de%20pessoas%3A%0A-%20Melhor%20hor%C3%A1rio%3A" aria-label="Falar no WhatsApp da Korai">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11 11 0 0 0 2.1 17.2L1 23l5.9-1.1A11 11 0 0 0 20.5 3.5zm-8.5 17a9.1 9.1 0 0 1-4.6-1.3l-.3-.2-3.5.7.7-3.4-.2-.3A9.1 9.1 0 1 1 12 20.5zm5-6.8c-.3-.1-1.6-.8-1.9-.9s-.4-.1-.6.1-.7.9-.8 1-.3.2-.6.1a7.4 7.4 0 0 1-2.2-1.4 8.2 8.2 0 0 1-1.5-1.9c-.2-.3 0-.4.1-.6l.4-.5.1-.3c0-.1 0-.3 0-.4s-.6-1.5-.8-2-.4-.5-.6-.5h-.5c-.2 0-.4.1-.6.3a2 2 0 0 0-.6 1.5 3.5 3.5 0 0 0 .7 1.9 8 8 0 0 0 3.2 3 10 10 0 0 0 2.3.8 2.7 2.7 0 0 0 1.8-.6 2.2 2.2 0 0 0 .5-1.6c0-.2-.1-.3-.3-.4z"/></svg>
+    <span>WhatsApp</span>
+  </a>
+  <script>
+    /* ============================================================
+       PREÇOS — único lugar para atualizar quando Gu passar novos valores.
+       Não inventar números. Formato: "29,90" (o script prefixa "R$ ").
+       ============================================================ */
+    window.PRECOS_VIDA = {
+      pessoaFisicaMes: "29,90",
+      empresarialMes: "19,90"
+    };
+    (function (p) {
+      function fmt(v) {
+        if (v == null || String(v).trim() === "") return null;
+        var s = String(v).trim();
+        return /^R\$\s*/i.test(s) ? s : "R$ " + s;
+      }
+      document.querySelectorAll("[data-preco]").forEach(function (el) {
+        var txt = fmt(p[el.getAttribute("data-preco")]);
+        if (txt) el.textContent = txt;
+      });
+    })(window.PRECOS_VIDA);
+
+    /* Agenda Google (conta koraiseguros@gmail.com). Se voltar a null,
+       os botões [data-agenda] abrem o WhatsApp com a mensagem de agendamento. */
+    window.AGENDA_URL = "https://calendar.google.com/calendar/appointments/schedules/AcZssZ0FesYQ-jqAAyN9j8XENL_C7fIwui_w7Sd4ec4OY8SmBX63THj448hMxafUBCrdy1UzATALx2pD";
+    (function () {
+      var url = window.AGENDA_URL;
+      var fallback = "https://wa.me/5512992097388?text=Ol%C3%A1%21%20Quero%20agendar%20minha%20reuni%C3%A3o%20de%20consultoria%20gratuita%20com%20o%20corretor.";
+      document.querySelectorAll("[data-agenda]").forEach(function (el) {
+        if (url && String(url).trim()) {
+          el.href = String(url).trim();
+          el.setAttribute("target", "_blank");
+          el.setAttribute("rel", "noopener noreferrer");
+        } else {
+          el.href = fallback;
+          el.removeAttribute("target");
+          el.removeAttribute("rel");
+        }
+      });
+    })();
+  </script>
+  <script>
+    (function () {
+      var nodes = document.querySelectorAll(".reveal");
+      if (!nodes.length) return;
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        nodes.forEach(function (el) { el.classList.add("in"); });
+        return;
+      }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) {
+            e.target.classList.add("in");
+            io.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.14, rootMargin: "0px 0px -8% 0px" });
+      nodes.forEach(function (el) { io.observe(el); });
+    })();
+  </script>
+</body>
+</html>
